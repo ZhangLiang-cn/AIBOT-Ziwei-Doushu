@@ -1,0 +1,20 @@
+{
+  "action": "chart",
+  "birth": {
+    "year": 1990,
+    "month": 6,
+    "day": 15,
+    "calendar": "solar",
+    "time": "08:30",
+    "gender": "男",
+    "city": "北京市—朝阳区",
+    "utcOffsetMinutes": 480,
+    "longitude": 116.4
+  },
+  "year": 2026,
+  "school": {
+    "brightnessSchool": "default",
+    "leapMonth": "split",
+    "lateZishi": "next-day"
+  }
+}
